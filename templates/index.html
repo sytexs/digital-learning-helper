@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Digital Learning Helper</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header>
+    <h1>Digital Learning Helper</h1>
+    <p>Upload one PDF you are studying. I will summarize it, answer your questions about it, and quiz you on it.</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>1. Upload and Summary</h2>
+      <form id="upload-form">
+        <label for="pdf">PDF to study:</label>
+        <input type="file" id="pdf" accept="application/pdf" required>
+        <button>Upload</button>
+      </form>
+      <div id="summary" class="output" aria-live="polite"></div>
+    </section>
+
+    <section>
+      <h2>2. Ask the Helper</h2>
+      <div id="chat-log" aria-live="polite"></div>
+      <form id="ask-form">
+        <label for="question" class="hidden">Your question</label>
+        <input id="question" placeholder="Ask a question about the document" autocomplete="off" required>
+        <button>Ask</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>3. Quiz Me</h2>
+      <button id="quiz-button">Quiz Me</button>
+      <div id="quiz" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

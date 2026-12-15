@@ -1,0 +1,25 @@
+body { margin: 0; font-family: system-ui, sans-serif; background: #eef3f8; color: #1d2b3a; }
+header { background: linear-gradient(135deg, #13706e, #1f3c88); color: white; padding: 28px 16px; text-align: center; }
+header h1 { margin: 0 0 8px; letter-spacing: 1px; }
+header p { margin: 0; color: #9df2e2; }
+main { max-width: 860px; margin: 0 auto; padding: 16px; }
+section { background: white; border-radius: 12px; padding: 16px 20px; margin-bottom: 16px; box-shadow: 0 1px 4px rgb(0 0 0 / 0.12); }
+h2 { margin-top: 0; color: #1f3c88; font-size: 1.25em; }
+form { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+#question { flex: 1; padding: 9px; font-size: 1em; border: 1px solid #9fb3c8; border-radius: 8px; }
+button { background: #13706e; color: white; border: 0; border-radius: 8px; padding: 9px 18px; font-size: 1em; cursor: pointer; }
+button:disabled { background: #8ca5a4; cursor: wait; }
+.hidden { position: absolute; left: -9999px; }
+.output, #chat-log p { white-space: pre-wrap; line-height: 1.5; }
+.output:not(:empty) { margin-top: 14px; padding: 12px 14px; background: #f4f8fb; border-radius: 8px; }
+#chat-log p { margin: 0 0 10px; padding: 10px 14px; border-radius: 8px; }
+#chat-log .you { background: #dff5ef; margin-left: 15%; }
+#chat-log .helper { background: #f4f8fb; margin-right: 15%; }
+#chat-log .you::before { content: 'You: '; font-weight: bold; }
+#chat-log .helper::before { content: 'Helper: '; font-weight: bold; color: #13706e; }
+#quiz-button { margin-bottom: 8px; }
+.question { border-top: 1px solid #dde5ee; padding: 8px 0; }
+.question > p { font-weight: bold; margin: 8px 0 4px; }
+.question ol { margin: 0 0 6px; }
+summary { cursor: pointer; color: #13706e; font-weight: bold; }
+details p { margin: 6px 0; }
